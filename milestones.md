@@ -8,14 +8,12 @@ timeline
 section Cogent3
 TBA 
 : estimate genetic distance from unaligned sequences
-: refactor parse.genbank.Location to be PEP8 compliant
 : Update docs to include new capabilities, e.g. the Lin-Rajan-Moret distance
 : Update docs for the handling of sequence annotations 
 Gavin 
 : Annotation refactor design 
 : change type argument to biotype in annotations
 : A db API for handling annotations
-: refactor genbank coordinate handling objects
 Kath 
 : SeqView changing operations on Sequences to act as views until necessary
 
