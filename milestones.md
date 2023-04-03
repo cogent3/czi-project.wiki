@@ -11,11 +11,11 @@ TBA
 : Update docs to include new capabilities, e.g. the Lin-Rajan-Moret distance
 : Update docs for the handling of sequence annotations 
 Gavin 
-: Annotation refactor design 
 : change type argument to biotype in annotations
 : A db API for handling annotations
 Kath 
 : SeqView changing operations on Sequences to act as views until necessary
+: Annotation refactor design
 
 Robert 
 : add Lin-Rajan-Moret tree distance metric
