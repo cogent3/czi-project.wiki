@@ -1,18 +1,16 @@
 ## Milestones
 # April Release
 
+## Code release
 
 ```mermaid
 timeline
 
 section Cogent3
-TBA 
-: estimate genetic distance from unaligned sequences
-: Update docs to include new capabilities, e.g. the Lin-Rajan-Moret distance
-: Update docs for the handling of sequence annotations 
 Gavin 
 : change type argument to biotype in annotations
 : review Lin-Rajan-Moret tree distance metric
+: estimate genetic distance from unaligned sequences
 
 Vijini
 : review Lin-Rajan-Moret tree distance metric
@@ -43,8 +41,17 @@ Vijini
 : Make new release on both conda & PyPI 
 : Add CZI logo to repositories
 ```
----
 
+## Case study / documentation
+```mermaid
+timeline
+
+section Cogent3
+TBA 
+: Update docs to include new capabilities, e.g. the Lin-Rajan-Moret distance
+: Update docs for the handling of sequence annotations 
+```
+---
 
 # August Release
     
