@@ -12,13 +12,16 @@ TBA
 : Update docs for the handling of sequence annotations 
 Gavin 
 : change type argument to biotype in annotations
-: A db API for handling annotations
+: review Lin-Rajan-Moret tree distance metric
+
+Vijini
+: review Lin-Rajan-Moret tree distance metric
+
 Kath 
 : SeqView changing operations on Sequences to act as views until necessary
 : Annotation refactor design
-
-Robert 
-: add Lin-Rajan-Moret tree distance metric
+: A db API for handling annotations
+: integrate the above two
 
 Richard 
 : submit cogent3 to Bioconda
